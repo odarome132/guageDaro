@@ -214,6 +214,10 @@ backlog() {
     '7.127	type: test	area: policy	test(policy): pin Account.validate boundary behaviour' \
     '7.128	type: test	area: policy	test(policy): pin validRole boundary behaviour' \
     '7.129	type: test	area: policy	test(policy): pin validHomeDomain boundary behaviour' \
+    '7.130	type: test	area: model	test(account): pin Equal boundary behaviour at internal/model/account.go:23' \
+    '7.131	type: test	area: model	test(account): pin validThreshold boundary behaviour at internal/model/account.go:27' \
+    '7.132	type: test	area: model	test(account): pin Valid boundary behaviour at internal/model/account.go:42' \
+    '7.133	type: test	area: model	test(account): pin Equal boundary behaviour at internal/model/account.go:47' \
     'G1	type: test	area: rules	gate: every P0 requirement has passing tests' \
     'G2	type: test	area: rules	gate: every scenario has a fixture and expected findings' \
     'G3	type: test	area: cli	gate: fail-closed paths all exit non-zero' \
